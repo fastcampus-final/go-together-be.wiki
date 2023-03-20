@@ -7,5 +7,4 @@
   <ul>
     <li><a href="https://github.com/fastcampus-final/go-together-be/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5"> 🌿 브랜치 전략 </a></li>
     <li><a href="https://github.com/fastcampus-final/go-together-be/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98"> 📜 팀 컨벤션 </li>
-    <li><a href="https://www.naver.com/"> 네이버 </a></li>
   </ul>
