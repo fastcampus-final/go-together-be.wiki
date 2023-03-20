@@ -1,4 +1,4 @@
-<h1> Home </h1>
+<h1> 🏠 Home </h1>
   <ul>
     <li><a href="https://github.com/fastcampus-final/go-together-be/wiki#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C"> 👋 프로젝트 소개 </a></li>
   </ul>
